@@ -1,3 +1,4 @@
+
 # CareerFit AI — Resume Intelligence Dashboard (rewritten)
 
 A React + Vite frontend and FastAPI backend. This version analyses a resume **without requiring a job description**. It extracts readable text from PDF, DOCX and TXT files, checks it against a built-in skill catalogue, and presents separate dashboard views for the skill profile, gaps, evidence, recommendations and roadmap.
@@ -71,3 +72,7 @@ Open http://127.0.0.1:5173. Vite proxies `/api` and `/health` to FastAPI on port
 - Optional profile modal stores only a display name and optional email in this browser's local storage. It is not account authentication and no password is collected. The dashboard works without it.
 - Learning Route prioritises partially demonstrated skills before skills not detected in the resume. Select a skill to open YouTube lessons, practice searches and project tutorials.
 - Learning links are live search links so the learner can choose current videos and the language or teaching style they prefer.
+
+# CareerFit-AI
+AI-powered career guidance and resume builder platform
+ 54d7b9d51c76c6ffda97ddea81cc8be165068eeb
